@@ -1,5 +1,11 @@
 # Current production source
 
+Staff Hosting moved from `c5ed8b8a89430c6a` to **`5c92eb70b152f2d2`** on 02 December 2026 at 00:53:32 IST. Customer Hosting stayed at `7282dc18c8094d1c`. No live sale, provider collection, physical print, menu write or journal reset was performed. The publication required no billing pause.
+
+[Staff POS source and verification](releases/pos-20261202-print-bill/README.md) · [Customer ordering source and verification](releases/ordering-20261104-7282dc18c8094d1c/README.md) · [Operator handoff](docs/coffee-bond-ai/CURRENT_HANDOFF.md)
+
+## Historical November 25 mapping
+
 The authoritative source snapshot for the November 25, 2026 Staff release is [releases/general-pwa-offline-20261125](releases/general-pwa-offline-20261125/README.md).
 
 | Deployed surface | Identity | Source |
