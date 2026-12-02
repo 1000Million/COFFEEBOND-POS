@@ -1,0 +1,229 @@
+{
+  "changedSourceFiles": {
+    "backend/authorizePosAddOns/posAddOnAuthorization.js": {
+      "after": "7c37ea5f1bcd9fff7012a0dc104476e8a7116ccdf58465c6ab10ab4db821581a",
+      "before": "3545e53d83198f65e036c03114ea23a4f988f7d2b3dd7c8c79988a17892b090d"
+    },
+    "backend/authorizePosAddOns/recipeSubstitution.cjs": {
+      "after": "663106b2213b56c4de2a21f1931866823060d53c0f4268ae1d3c3adf746633ec",
+      "before": null
+    },
+    "backend/commitPosCheckout/onlineOrderInventory.js": {
+      "after": "413632368d41386880cbb5160f084763998b4191a5da033978b67c7f0c9aeae6",
+      "before": "f68dc3445114710935e10149c5494e767d054f512a21847ec792b7afa5587006"
+    },
+    "backend/commitPosCheckout/posAddOnAuthorization.js": {
+      "after": "5dbdc14b219ac6c503434bdef02bdb96040be12e354875a04ff0c4e99e4f1abd",
+      "before": "4b376cc6d1c018359246cd2a49de7c6b2c138fddb77adfaf10df989b0f427300"
+    },
+    "backend/commitPosCheckout/posCheckoutCommit.js": {
+      "after": "282d463ce522b0dd6f00fd37a5af3248b83c59f80d63c56532da584bd4c88f99",
+      "before": "ce3c24d2ed876faa065a4d70d3cc54d36a60485b6c87f226792b3a1ce2cc9a9e"
+    },
+    "backend/commitPosCheckout/recipeSubstitution.cjs": {
+      "after": "663106b2213b56c4de2a21f1931866823060d53c0f4268ae1d3c3adf746633ec",
+      "before": null
+    },
+    "backend/createPosRazorpaySession/posAddOnAuthorization.js": {
+      "after": "49d6f6cd27b58e0c5f5d65938bc36d3ef2bfe67dec56326fb0dad9e7265cec8b",
+      "before": "83e06114ffd5364963941daffbfd05332a2b85ea173065e361a5d11aea7f49fd"
+    },
+    "backend/createPosRazorpaySession/posRazorpay.js": {
+      "after": "f6bdbddc29c850381ef911a8de353fe9f9cfd35c00f67ea6fabb23d1ae70e895",
+      "before": "32a94367ab1f6687a66907b3c2a804d337aadfbd75068cd485fffff163b80f24"
+    },
+    "backend/createPosRazorpaySession/recipeSubstitution.cjs": {
+      "after": "663106b2213b56c4de2a21f1931866823060d53c0f4268ae1d3c3adf746633ec",
+      "before": null
+    },
+    "backend/offlineCash/deployed-table/posAddOnAuthorization.js": {
+      "after": "db4a17eae00ccba46119f8c79eeb7dd3d6185e647964136c6c06b08f6de4efae",
+      "before": "301e0d8e7e38853c821eb5c60aff71d32bb043f32197b2ac12076fbd2832076b"
+    },
+    "backend/offlineCash/deployed-table/posInventory.cjs": {
+      "after": "8fdf50258020db43fc28d16106d8d5976c0c3017d9ec81675900359da3a1c11b",
+      "before": "4b8a10c5c8fe1e22721cfc82a3f66032b4787aa7679ed983557494ba7759f5d4"
+    },
+    "backend/offlineCash/deployed-table/recipeSubstitution.cjs": {
+      "after": "663106b2213b56c4de2a21f1931866823060d53c0f4268ae1d3c3adf746633ec",
+      "before": null
+    },
+    "backend/offlineCash/deployed-table/tableService.js": {
+      "after": "7cee5c266cefb67e5ad5a9f1f915de9096df7bc99c52c02f65d7cb6e240ad785",
+      "before": "0aab0eb8cac71c7f5d20b75db7824fd833d2e8aa82566a73795d7526c9f1e361"
+    },
+    "backend/offlineCash/offlineCash.js": {
+      "after": "b2b5d66dd7b16d7eee49ae4dc24724804b8da4ca881798f5f5eeea5a56135c35",
+      "before": "4eea3d763ac6a6481f6d761fc085fb8963359e4b2ed774f94c2b5d76bef79e7d"
+    },
+    "backend/offlineCash/onlineOrderInventory.js": {
+      "after": "413632368d41386880cbb5160f084763998b4191a5da033978b67c7f0c9aeae6",
+      "before": "f68dc3445114710935e10149c5494e767d054f512a21847ec792b7afa5587006"
+    },
+    "backend/offlineCash/posAddOnAuthorization.js": {
+      "after": "ed5831df34a3449152e3762f6dc6dba0db6767926377d9948e8a89a414ccc739",
+      "before": "4da7b0e0a51b11b6817bac7a6b6d57e520ae89752e958f03bea43143c7e010d2"
+    },
+    "backend/offlineCash/recipeSubstitution.cjs": {
+      "after": "663106b2213b56c4de2a21f1931866823060d53c0f4268ae1d3c3adf746633ec",
+      "before": null
+    },
+    "backend/tableService/posAddOnAuthorization.js": {
+      "after": "db4a17eae00ccba46119f8c79eeb7dd3d6185e647964136c6c06b08f6de4efae",
+      "before": "301e0d8e7e38853c821eb5c60aff71d32bb043f32197b2ac12076fbd2832076b"
+    },
+    "backend/tableService/posInventory.cjs": {
+      "after": "8fdf50258020db43fc28d16106d8d5976c0c3017d9ec81675900359da3a1c11b",
+      "before": "4b8a10c5c8fe1e22721cfc82a3f66032b4787aa7679ed983557494ba7759f5d4"
+    },
+    "backend/tableService/recipeSubstitution.cjs": {
+      "after": "663106b2213b56c4de2a21f1931866823060d53c0f4268ae1d3c3adf746633ec",
+      "before": null
+    },
+    "backend/tableService/tableService.js": {
+      "after": "7cee5c266cefb67e5ad5a9f1f915de9096df7bc99c52c02f65d7cb6e240ad785",
+      "before": "0aab0eb8cac71c7f5d20b75db7824fd833d2e8aa82566a73795d7526c9f1e361"
+    },
+    "staff/frontend/data/orders/posOrderRepository.ts": {
+      "after": "0efb5dfd022b9ad89b693c7f31de2ab4d839e88e60f31615653fa7ce87c7234f",
+      "before": "98616502f41dc46b0fd872e190f503eb6fdbe16dc1f7e1c8f82a9e040261d843"
+    },
+    "staff/frontend/lib/posRazorpay.ts": {
+      "after": "e0296cb735e72935df21356c44c31636e1ab29564bebbcf3bc50e2f2744738e1",
+      "before": "a7a0f6e38d3e24c6ac1fb669f3699b31c2b98d2f663a03b2f674ff5eafd07c2d"
+    },
+    "staff/frontend/lib/saveAddOnDefinition.ts": {
+      "after": "4a4c88c823ef54fa31cac1d5962900b8d69108932c458d6ea5f0949e277447b2",
+      "before": "70b00a0fac4cad7a1063661cf4927a13353ae3397a2c670afed9570147bb66ab"
+    },
+    "staff/frontend/pages/pos/POSHome.tsx": {
+      "after": "7f270574c9b77b928b8d4dbec2f60f0d390ef38f374c28218878189276d3e4a5",
+      "before": "2fa4b3e83ca5de98d863f60b76aaff6fc3cb41af76841c1c35a3dfca1a9b06f9"
+    },
+    "staff/scripts/test-composite-product-policy.mjs": {
+      "after": "4175254b5bdae8cd4bfaee4b9cf3f9134237667a8e2db7af40703114ba56d3e0",
+      "before": "e4dc279dfa7f6405d3030b7c8cd8fa3e59b56c288b3ce41db1c5be0d7573393e"
+    }
+  },
+  "customerBaseline": "7282dc18c8094d1c",
+  "functionTargets": {
+    "authorizePosAddOns": {
+      "changedMembers": {
+        "posAddOnAuthorization.js": {
+          "after": "7c37ea5f1bcd9fff7012a0dc104476e8a7116ccdf58465c6ab10ab4db821581a",
+          "before": "3545e53d83198f65e036c03114ea23a4f988f7d2b3dd7c8c79988a17892b090d"
+        },
+        "recipeSubstitution.cjs": {
+          "after": "663106b2213b56c4de2a21f1931866823060d53c0f4268ae1d3c3adf746633ec",
+          "before": null
+        }
+      },
+      "forwardPrivateArchiveSha256": "605b01fe813859b8ea5251309b0e01ad6e201a72e3a13b1648a1467b4a3ffb33",
+      "rollbackArchiveSha256": "44670d0e9a9a8f381492bd50e47dbafca98c2f731eb8404027dc031a6240ac7e"
+    },
+    "commitPosCheckout": {
+      "changedMembers": {
+        "onlineOrderInventory.js": {
+          "after": "413632368d41386880cbb5160f084763998b4191a5da033978b67c7f0c9aeae6",
+          "before": "f68dc3445114710935e10149c5494e767d054f512a21847ec792b7afa5587006"
+        },
+        "posAddOnAuthorization.js": {
+          "after": "5dbdc14b219ac6c503434bdef02bdb96040be12e354875a04ff0c4e99e4f1abd",
+          "before": "4b376cc6d1c018359246cd2a49de7c6b2c138fddb77adfaf10df989b0f427300"
+        },
+        "posCheckoutCommit.js": {
+          "after": "282d463ce522b0dd6f00fd37a5af3248b83c59f80d63c56532da584bd4c88f99",
+          "before": "ce3c24d2ed876faa065a4d70d3cc54d36a60485b6c87f226792b3a1ce2cc9a9e"
+        },
+        "recipeSubstitution.cjs": {
+          "after": "663106b2213b56c4de2a21f1931866823060d53c0f4268ae1d3c3adf746633ec",
+          "before": null
+        }
+      },
+      "forwardPrivateArchiveSha256": "a5dd2f2a8109184d5219a1064872827faa0fd312ab401688560b78174e6de690",
+      "rollbackArchiveSha256": "7ac2a5252aec44ea1436f44bb516fb9c37cae00ccd8ff62065f682419305a07d"
+    },
+    "createPosRazorpaySession": {
+      "changedMembers": {
+        "posAddOnAuthorization.js": {
+          "after": "49d6f6cd27b58e0c5f5d65938bc36d3ef2bfe67dec56326fb0dad9e7265cec8b",
+          "before": "83e06114ffd5364963941daffbfd05332a2b85ea173065e361a5d11aea7f49fd"
+        },
+        "posRazorpay.js": {
+          "after": "f6bdbddc29c850381ef911a8de353fe9f9cfd35c00f67ea6fabb23d1ae70e895",
+          "before": "32a94367ab1f6687a66907b3c2a804d337aadfbd75068cd485fffff163b80f24"
+        },
+        "recipeSubstitution.cjs": {
+          "after": "663106b2213b56c4de2a21f1931866823060d53c0f4268ae1d3c3adf746633ec",
+          "before": null
+        }
+      },
+      "forwardPrivateArchiveSha256": "8da06fa0847e687756460cc95f3a57b1216de909d30226f3ade1a924f35f1ec8",
+      "rollbackArchiveSha256": "ad8794e8aae00b6c61b63b98e35d059f1f307c13534e5ca900fea366c9722f16"
+    },
+    "offlineCash": {
+      "changedMembers": {
+        "deployed-table/posAddOnAuthorization.js": {
+          "after": "db4a17eae00ccba46119f8c79eeb7dd3d6185e647964136c6c06b08f6de4efae",
+          "before": "301e0d8e7e38853c821eb5c60aff71d32bb043f32197b2ac12076fbd2832076b"
+        },
+        "deployed-table/posInventory.cjs": {
+          "after": "8fdf50258020db43fc28d16106d8d5976c0c3017d9ec81675900359da3a1c11b",
+          "before": "4b8a10c5c8fe1e22721cfc82a3f66032b4787aa7679ed983557494ba7759f5d4"
+        },
+        "deployed-table/recipeSubstitution.cjs": {
+          "after": "663106b2213b56c4de2a21f1931866823060d53c0f4268ae1d3c3adf746633ec",
+          "before": null
+        },
+        "deployed-table/tableService.js": {
+          "after": "7cee5c266cefb67e5ad5a9f1f915de9096df7bc99c52c02f65d7cb6e240ad785",
+          "before": "0aab0eb8cac71c7f5d20b75db7824fd833d2e8aa82566a73795d7526c9f1e361"
+        },
+        "offlineCash.js": {
+          "after": "b2b5d66dd7b16d7eee49ae4dc24724804b8da4ca881798f5f5eeea5a56135c35",
+          "before": "4eea3d763ac6a6481f6d761fc085fb8963359e4b2ed774f94c2b5d76bef79e7d"
+        },
+        "onlineOrderInventory.js": {
+          "after": "413632368d41386880cbb5160f084763998b4191a5da033978b67c7f0c9aeae6",
+          "before": "f68dc3445114710935e10149c5494e767d054f512a21847ec792b7afa5587006"
+        },
+        "posAddOnAuthorization.js": {
+          "after": "ed5831df34a3449152e3762f6dc6dba0db6767926377d9948e8a89a414ccc739",
+          "before": "4da7b0e0a51b11b6817bac7a6b6d57e520ae89752e958f03bea43143c7e010d2"
+        },
+        "recipeSubstitution.cjs": {
+          "after": "663106b2213b56c4de2a21f1931866823060d53c0f4268ae1d3c3adf746633ec",
+          "before": null
+        }
+      },
+      "forwardPrivateArchiveSha256": "427a966b7722d4f3e28af96994993b669fd35ca9e5e387562df2cf968a2e9b8a",
+      "rollbackArchiveSha256": "9e5c5ff9a7648da68ace422cfc459b992e705c934ed8fc46e28af6f9b7181953"
+    },
+    "tableService": {
+      "changedMembers": {
+        "posAddOnAuthorization.js": {
+          "after": "db4a17eae00ccba46119f8c79eeb7dd3d6185e647964136c6c06b08f6de4efae",
+          "before": "301e0d8e7e38853c821eb5c60aff71d32bb043f32197b2ac12076fbd2832076b"
+        },
+        "posInventory.cjs": {
+          "after": "8fdf50258020db43fc28d16106d8d5976c0c3017d9ec81675900359da3a1c11b",
+          "before": "4b8a10c5c8fe1e22721cfc82a3f66032b4787aa7679ed983557494ba7759f5d4"
+        },
+        "recipeSubstitution.cjs": {
+          "after": "663106b2213b56c4de2a21f1931866823060d53c0f4268ae1d3c3adf746633ec",
+          "before": null
+        },
+        "tableService.js": {
+          "after": "7cee5c266cefb67e5ad5a9f1f915de9096df7bc99c52c02f65d7cb6e240ad785",
+          "before": "0aab0eb8cac71c7f5d20b75db7824fd833d2e8aa82566a73795d7526c9f1e361"
+        }
+      },
+      "forwardPrivateArchiveSha256": "3463fced9b82278b09bca57faa6628058000605d598cd2672b29c7c18a62ae2a",
+      "rollbackArchiveSha256": "61a67e7f25206782e0af703e00c900356b1249e1db12c93381907bcfdf951c4b"
+    }
+  },
+  "productionDataPatchAuthorized": false,
+  "sourceBaselineCommit": "3c6f55e26ee7281f1939f80c74c4e847d21b8709",
+  "staffBaseline": "5c92eb70b152f2d2",
+  "staffTarget": "hosting:staff"
+}
