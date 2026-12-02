@@ -10,7 +10,7 @@
     "dev:customer": "node tools/frontend-entry.mjs dev customer",
     "build:staff": "node tools/frontend-entry.mjs build staff",
     "build:customer": "node tools/frontend-entry.mjs build customer",
-    "lint": "npm --prefix releases/pos-20261202-print-bill/staff run lint",
+    "lint": "npm --prefix releases/pos-20261202-staff-recovery/staff run lint",
     "deploy:preview": "node tools/frontend-entry.mjs publish",
     "deploy:hosting": "node tools/frontend-entry.mjs publish",
     "provision:go-live-users": "node scripts/provision-go-live-users.mjs",
