@@ -4,7 +4,7 @@ import { join, resolve } from 'node:path';
 
 const root = resolve(import.meta.dirname, '..');
 const locations = {
-  staff: 'releases/pos-20261202-staff-recovery/staff',
+  staff: 'releases/pos-20261202-beverage/staff',
   customer: 'releases/ordering-20261104-7282dc18c8094d1c/customer',
 };
 const [action, surface, ...args] = process.argv.slice(2);
