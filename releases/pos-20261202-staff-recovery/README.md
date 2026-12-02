@@ -25,3 +25,5 @@ The Staff-only source snapshot contains its existing build dependencies. For dep
 | posRazorpayWebhook | `posrazorpaywebhook-00005-var` |
 | settlePosCheckout | `settleposcheckout-00002-vuh` |
 | tableService | `tableservice-00006-vav` |
+
+[14-area release QA](RELEASE-QA.md)
