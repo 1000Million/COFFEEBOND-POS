@@ -10,3 +10,10 @@ coverage/
 .firebase/
 data/imports/*.xlsx
 /reports/
+
+# Generated source reproduction output
+/releases/*/evidence/
+/releases/*/release-qualification/
+dist-customer/
+
+node_modules

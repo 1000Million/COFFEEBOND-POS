@@ -1,0 +1,9 @@
+# Coffee Bond POS handoff, December 2, 2026
+
+Staff Hosting moved from `c5ed8b8a89430c6a` to **`5c92eb70b152f2d2`** on 02 December 2026 at 00:53:32 IST. Customer Hosting stayed at `7282dc18c8094d1c`. No live sale, provider collection, physical print, menu write or journal reset was performed. The publication required no billing pause.
+
+The four operating stores may continue billing. On an idle online till, finish any checkout, resolve pending payment by its original reference and sync outstanding offline work. Choose **Refresh** when Staff displays **A new version is available**. On a populated Takeaway or Delivery cart, check **Print bill** before selecting tender. Keep Sector 51 closed to new billing and preserve its journal and enrollment. Individual till adoption requires an operator check.
+
+TypeScript, the repository lint command, production build and seven focused tests passed. A second TypeScript check passed on Node 20. The source snapshot independently rebuilt all 102 Staff output files byte-for-byte. The signed offline fixture verified seven behaviors including unchanged journal effects and the ordinary-Chrome restart restriction. Live public smoke reached sign-in at four POS widths and on the Admin route. New uncaught browser errors: 0. ERROR-or-higher entries across the nine services in the bounded release window: 0. Authenticated POS behavior was exercised in isolated fixtures. Authenticated production navigation, actual till adoption, physical output and provider-to-bank settlement remain unverified. The expired managed-payment panel still reports `INVALID_RECOVERY_REQUEST`. For an uncertain attempt use original-reference recovery before a new collection.
+
+[Staff changes, QA and service revisions](../../releases/pos-20261202-print-bill/README.md) · [Customer source and provenance](../../releases/ordering-20261104-7282dc18c8094d1c/README.md)

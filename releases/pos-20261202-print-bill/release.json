@@ -1,0 +1,66 @@
+{
+  "activeBuildFileCount": 102,
+  "correctedOfflineCashSha256": "9e5c5ff9a7648da68ace422cfc459b992e705c934ed8fc46e28af6f9b7181953",
+  "customer": "7282dc18c8094d1c",
+  "customerSourceCommit": "625dfe2f37474254ce9bb31271347f1654fe9e43",
+  "forwardPathManifestSha256": "d591ecaf41512394fbe8e72d56a2f4efb1091d85c28cbc9ee08d82204114ca75",
+  "forwardZipSha256": "e5f135c31c46ca51312d29cc718f8a5394bb14303e967e2f71eb3a7e6a4804e1",
+  "functionRevisions": {
+    "authorizePosAddOns": "authorizeposaddons-00011-dad",
+    "cancelPosRazorpaySession": "cancelposrazorpaysession-00004-zir",
+    "commitPosCheckout": "commitposcheckout-00004-wiq",
+    "createPosRazorpaySession": "createposrazorpaysession-00005-suv",
+    "getPosRazorpayStatus": "getposrazorpaystatus-00005-zez",
+    "offlineCash": "offlinecash-00004-pem",
+    "posRazorpayWebhook": "posrazorpaywebhook-00005-var",
+    "settlePosCheckout": "settleposcheckout-00002-vuh",
+    "tableService": "tableservice-00006-vav"
+  },
+  "integratedPatchSha256": "658bff6690e19edeff76362409004eecc977ea4c286e5dd10f0dd2886084a94f",
+  "modifiedFeatureFiles": {
+    "frontend/components/pos/ReceiptModal.tsx": {
+      "new": "846cd63b744ab2798ee931900918515b6dac2aaaa01f484b15ecf91eef5c89c0",
+      "old": "05ea3f542b478a111d0f253061b392dcc3adb9ec3539198e60450351abfbf16e"
+    },
+    "frontend/lib/pos/guestBill.ts": {
+      "new": "6f3f9778f6a2a3072d607b65df349b71b4955450c517b8e393484c8e9baeba41",
+      "old": null
+    },
+    "frontend/lib/pos/posOrderLifecycle.ts": {
+      "new": "c74bebc572c9347e798d3936ea45abc968e07d208dfd8197338df52ba2dcc8e6",
+      "old": "9c958d3e2c12d331b8cd2fc68c331b795e95d4ae57074161f3edfb5622ee8853"
+    },
+    "frontend/lib/pos/printReceiptElement.ts": {
+      "new": "c2cb7eeb60edbaa84c4ed360938e7d2e2dd18ce325c64bb5b4028836ca6ea86b",
+      "old": null
+    },
+    "frontend/lib/pos/watchGuestBillSources.ts": {
+      "new": "55d24e5a4925e4cd1b57caf249b5d0537e89bc3739654578c497f308496d8f03",
+      "old": null
+    },
+    "frontend/pages/pos/POSHome.tsx": {
+      "new": "2fa4b3e83ca5de98d863f60b76aaff6fc3cb41af76841c1c35a3dfca1a9b06f9",
+      "old": "e087c464613c23453e6fd820514f706635a0fb97a8c7c1c129ad308fad4e13a9"
+    },
+    "frontend/pages/pos/POSMobile.css": {
+      "new": "01479548025389f1fae3644ad8eccb9b48873689cd401d024e1d19f3dc6a87c4",
+      "old": "10f4faa90021312add4eb4df6f0741894447614daa3fddc3c2c24c1209d49fd4"
+    },
+    "scripts/test-guest-bill-print.mjs": {
+      "new": "3ac0ae7372005c787e63b5a697b7c10a10b19ac5a7ec16b223f5080a9aacd434",
+      "old": null
+    }
+  },
+  "originalGuestPatchSha256": "0e9db6e5ca8244f548b357358e80bdc4edf588a4f094e11fcbec11b15b854c85",
+  "overallQA": "PARTIAL",
+  "previousStaff": "c5ed8b8a89430c6a",
+  "publishedPaths": 3807,
+  "recoveryPathManifestSha256": "113523e7314ae25ab92f76751811a4eeb32afea506764b0ec50ef24a154ca786",
+  "recoveryZipSha256": "61588c410a61efe55a6544c30ab74cde9fc5f23d85d1d86ddd7c4ab70cd78f63",
+  "release": "sites/coffee-bond-pos/channels/live/releases/1796153012367000",
+  "releasedAtUTC": "2026-12-01T19:23:32.367Z",
+  "retainedImmutablePaths": 3728,
+  "reviewContinuityOverlaySha256": "97b7d31e1c3f9630e2d35c11bbe7c3d354f3bde47c33b19527aac54be38d2dc9",
+  "sourceHash": "1124d99c1dfc3d1dbed14cbeb0a79e982e866d27a7f7901d164dedcd654c1e68",
+  "staff": "5c92eb70b152f2d2"
+}
