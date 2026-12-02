@@ -14,7 +14,7 @@ The authoritative source snapshot for the November 25, 2026 Staff release is [re
 | tableService | tableservice-00005-gon | releases/general-pwa-offline-20261125/backend/tableService |
 | offlineCash | offlinecash-00003-mop | releases/general-pwa-offline-20261125/backend/offlineCash |
 
-The repository's pre-existing root application files originate from the July baseline. Use the November snapshot above for this deployed release. This additive publication preserves the historical files and does not deploy, merge main, activate stores, enroll devices, alter payments or modify production configuration.
+The pre-existing root application files are the July baseline. The November 25 snapshot records a historical release. Use the December Staff snapshot above for the current deployment and the separate customer snapshot for ordering.
 
 The snapshot includes all pinned Staff build inputs and exact members of the two named deployed function source packages. It does not map or certify the other 57 reported deployed Functions. Its provenance manifest records file hashes, source-package hashes and verification boundaries. Compiled historical Hosting assets, credentials, private signing material and production evidence/data are excluded.
 
