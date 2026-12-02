@@ -1,0 +1,30 @@
+{
+  "candidateCommit": "07daf0c0bf11808703d3930769904cecf2ef184c",
+  "candidateManifestSha256": "6e2f853b249bc70736b9d4c59f8cf2955cdabd326f5314c082c46af7451090c7",
+  "customerHosting": "7282dc18c8094d1c",
+  "forwardArchiveSha256": "c699709cf757837aa6a73a6dc5290be2bb094182af1cb85e14ee5bd19139996d",
+  "forwardPathManifestSha256": "1d8a314221ec1d26da5b0602b4cb886f7d5b1be544f723c1d3f04c957e4d6bae",
+  "functionRevisions": {
+    "authorizePosAddOns": "authorizeposaddons-00012-qaw",
+    "cancelPosRazorpaySession": "cancelposrazorpaysession-00005-sup",
+    "commitPosCheckout": "commitposcheckout-00005-hug",
+    "createPosRazorpaySession": "createposrazorpaysession-00006-dex",
+    "getPosRazorpayStatus": "getposrazorpaystatus-00006-kek",
+    "offlineCash": "offlinecash-00005-gun",
+    "posRazorpayWebhook": "posrazorpaywebhook-00006-jes",
+    "settlePosCheckout": "settleposcheckout-00002-vuh",
+    "tableService": "tableservice-00007-nid"
+  },
+  "liveBillingPauseRequired": false,
+  "previousStaff": "d2c2bf3a19989095",
+  "productionMenuChangedByRelease": false,
+  "publishedFilesVerified": 3960,
+  "qa": "PARTIAL",
+  "recoveryArchiveSha256": "12f036aa61331115447073a1e1a4dfc04f8eb0686dfad5d7271b4b5a5eeacf97",
+  "recoveryPathManifestSha256": "3cb383b043f2faa2222d13aa7987dc40d5571a2870749bdbf469a2e817e3e0ec",
+  "releasedAtUTC": "2026-12-02T09:17:06.481Z",
+  "retainedImmutablePaths": 3881,
+  "rollbackExecuted": false,
+  "staff": "8431f4def5d82e10",
+  "status": "LIVE_VERIFIED"
+}
