@@ -3111,7 +3111,7 @@ function POSWorkspace({ staffProfile, offlineOnly }: { staffProfile: StaffProfil
                     });
                   }else handleStoreChange(e);
                 }}
-                className="w-full min-w-0 max-w-full bg-transparent text-sm font-black text-[#2d1c19] outline-none md:w-auto md:min-w-[180px] lg:min-w-[190px]"
+                className="w-0 min-w-0 max-w-full flex-1 bg-transparent text-sm font-black text-[#2d1c19] outline-none md:w-auto md:flex-none md:min-w-[180px] lg:min-w-[190px]"
                 aria-label="Select POS store"
               >
                 {stores.map(s => (

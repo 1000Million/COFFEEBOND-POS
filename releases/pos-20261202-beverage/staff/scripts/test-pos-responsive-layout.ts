@@ -23,12 +23,12 @@ assert.match(
 );
 assert.match(
   source,
-  /w-full min-w-0 max-w-full bg-transparent[^\n]+md:min-w-\[180px\]/,
+  /w-0 min-w-0 max-w-full flex-1 bg-transparent[^\n]+md:w-auto md:flex-none md:min-w-\[180px\]/,
   'the store selector must be fluid on mobile and retain its desktop minimum width',
 );
 assert.match(
   source,
-  /grid w-full min-w-0 grid-cols-3[^\n]+md:flex md:w-auto/,
+  /pos-order-tabs[^\n]+w-full min-w-0 grid-cols-3[^\n]+md:flex md:w-auto/,
   'service-mode controls must fit the mobile viewport and return to a desktop row',
 );
 assert.match(
